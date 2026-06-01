@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: test-quayswitch-database-config
+data:
+  VECTORDB_HOST: "test-quayswitch-database"
+  VECTORDB_PORT: "8000"
